@@ -20,16 +20,18 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: uv pip install --system -e ".[dev]"
+        run: |
+          uv venv .venv
+          uv pip install --python .venv/bin/python -e ".[dev]"
 
       - name: Lint (ruff)
-        run: ruff check .
+        run: .venv/bin/ruff check .
 
       - name: Type-check (mypy)
-        run: mypy app
+        run: .venv/bin/mypy app
 
       - name: Run unit tests (pytest)
-        run: pytest
+        run: .venv/bin/pytest
 
   frontend:
     name: Frontend (tsc + vite build)
