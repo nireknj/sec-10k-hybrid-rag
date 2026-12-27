@@ -1,5 +1,7 @@
 # SEC 10-K Hybrid RAG & Evaluation Suite
 
+[![CI](https://github.com/nireknj/sec-10k-hybrid-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/nireknj/sec-10k-hybrid-rag/actions/workflows/ci.yml)
+
 Evaluated Hybrid RAG system over SEC 10-K financial filings (`NVDA`, `AAPL`, `MSFT`) combining table-aware Markdown parsing, Qdrant dense + BM25 RRF fusion, cross-encoder reranking with an abstention gate, SSE token streaming, and verifiable inline page citations.
 
 ![SEC 10-K Hybrid RAG Demo](docs/demo.gif)
