@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="docs/demo.gif" alt="SEC 10-K Research Terminal — Workspace, Benchmark, and Filings views" width="900" />
+<img src="docs/demo-v2.gif" alt="SEC 10-K Research Terminal — Workspace, Benchmark, and Filings views" width="900" />
 
 </div>
 
