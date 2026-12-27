@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Data & Vector Stores (downloaded/generated locally)
+data/filings/*.pdf
+data/filings/*.html
+data/filings/*.htm
+data/chunks_*.json
+qdrant_data/
+eval/results/traces_cache.json
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+node_modules/
+frontend/.next/
+frontend/dist/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db

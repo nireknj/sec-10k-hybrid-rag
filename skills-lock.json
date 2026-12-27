@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "gravitas": {
+      "commit": "4901e35520ae47499c891d8ce0b8a563cc361fe7",
+      "computedHash": "5fc0d50d40b01cabaca7ed4b8473ec5fa765fc980b9ce8582b5d20caf8e8746c",
+      "skillPath": "skills/gravitas/SKILL.md",
+      "source": "udaysharmadev/Gravitas",
+      "sourceType": "github"
+    },
+    "gravitas-highstakes": {
+      "commit": "4901e35520ae47499c891d8ce0b8a563cc361fe7",
+      "computedHash": "c4db06085e6b6de0d6dc2e26fff3b5f99272c079749044f39f2494c2765f180a",
+      "skillPath": "skills/gravitas-highstakes/SKILL.md",
+      "source": "udaysharmadev/Gravitas",
+      "sourceType": "github"
+    },
+    "gravitas-python": {
+      "commit": "4901e35520ae47499c891d8ce0b8a563cc361fe7",
+      "computedHash": "c0931328d16d2c51f0940d053b794c86d91d15f5402725e321c37a12f3206b40",
+      "skillPath": "skills/gravitas-python/SKILL.md",
+      "source": "udaysharmadev/Gravitas",
+      "sourceType": "github"
+    },
+    "gravitas-typescript": {
+      "commit": "4901e35520ae47499c891d8ce0b8a563cc361fe7",
+      "computedHash": "287c03f5aafadba852a23e200ce0332f52262a823539cae1accb8f77f1f74f8c",
+      "skillPath": "skills/gravitas-typescript/SKILL.md",
+      "source": "udaysharmadev/Gravitas",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

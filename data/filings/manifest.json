@@ -1,0 +1,50 @@
+[
+  {
+    "company": "NVIDIA Corporation",
+    "ticker": "NVDA",
+    "fiscal_year": 2026,
+    "filing_date": "2026-02-25",
+    "accession_number": "0001045810-26-000021",
+    "pdf_path": "NVDA_10K_2026.pdf"
+  },
+  {
+    "company": "NVIDIA Corporation",
+    "ticker": "NVDA",
+    "fiscal_year": 2025,
+    "filing_date": "2025-02-26",
+    "accession_number": "0001045810-25-000023",
+    "pdf_path": "NVDA_10K_2025.pdf"
+  },
+  {
+    "company": "Apple Inc.",
+    "ticker": "AAPL",
+    "fiscal_year": 2026,
+    "filing_date": "2026-11-03",
+    "accession_number": "0000320193-26-000026",
+    "pdf_path": "AAPL_10K_2026.pdf"
+  },
+  {
+    "company": "Apple Inc.",
+    "ticker": "AAPL",
+    "fiscal_year": 2025,
+    "filing_date": "2025-10-31",
+    "accession_number": "0000320193-25-000079",
+    "pdf_path": "AAPL_10K_2025.pdf"
+  },
+  {
+    "company": "Microsoft Corporation",
+    "ticker": "MSFT",
+    "fiscal_year": 2026,
+    "filing_date": "2026-07-29",
+    "accession_number": "0001193125-26-323660",
+    "pdf_path": "MSFT_10K_2026.pdf"
+  },
+  {
+    "company": "Microsoft Corporation",
+    "ticker": "MSFT",
+    "fiscal_year": 2025,
+    "filing_date": "2025-07-30",
+    "accession_number": "0000950170-25-100235",
+    "pdf_path": "MSFT_10K_2025.pdf"
+  }
+]

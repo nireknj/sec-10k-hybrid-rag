@@ -1,0 +1,1797 @@
+[
+  {
+    "id": "q001",
+    "bucket": "direct_lookup",
+    "question": "Who is NVIDIA's President and Chief Executive Officer in the FY2026 10-K?",
+    "ground_truth": "Jen-Hsun Huang",
+    "evidence_keywords": [
+      "Jen-Hsun Huang",
+      "President and Chief Executive Officer"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      22
+    ]
+  },
+  {
+    "id": "q002",
+    "bucket": "direct_lookup",
+    "question": "Who is NVIDIA's Executive Vice President and Chief Financial Officer in FY2026?",
+    "ground_truth": "Colette M. Kress",
+    "evidence_keywords": [
+      "Colette M. Kress",
+      "Chief Financial Officer"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      22
+    ]
+  },
+  {
+    "id": "q003",
+    "bucket": "direct_lookup",
+    "question": "Who serves as NVIDIA's Executive Vice President of Worldwide Field Operations in FY2026?",
+    "ground_truth": "Ajay K. Puri",
+    "evidence_keywords": [
+      "Ajay K. Puri",
+      "Worldwide Field Operations"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      22
+    ]
+  },
+  {
+    "id": "q004",
+    "bucket": "direct_lookup",
+    "question": "What was the end date of NVIDIA's FY2026 fiscal year?",
+    "ground_truth": "January 25, 2026",
+    "evidence_keywords": [
+      "January 25, 2026"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      1
+    ]
+  },
+  {
+    "id": "q005",
+    "bucket": "direct_lookup",
+    "question": "What was the end date of NVIDIA's FY2025 fiscal year?",
+    "ground_truth": "January 26, 2025",
+    "evidence_keywords": [
+      "January 26, 2025"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      1,
+      76
+    ]
+  },
+  {
+    "id": "q006",
+    "bucket": "direct_lookup",
+    "question": "Where is NVIDIA's corporate headquarters located?",
+    "ground_truth": "Santa Clara, California",
+    "evidence_keywords": [
+      "Santa Clara"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      1
+    ]
+  },
+  {
+    "id": "q007",
+    "bucket": "direct_lookup",
+    "question": "What manufacturing strategy does NVIDIA describe in Item 1 Business?",
+    "ground_truth": "A fabless and contract manufacturing strategy",
+    "evidence_keywords": [
+      "fabless",
+      "contract"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      16
+    ]
+  },
+  {
+    "id": "q008",
+    "bucket": "direct_lookup",
+    "question": "Which NVIDIA computing segment typically sees stronger revenue in the second half of its fiscal year?",
+    "ground_truth": "Desktop gaming products",
+    "evidence_keywords": [
+      "desktop gaming",
+      "second half"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      16
+    ]
+  },
+  {
+    "id": "q009",
+    "bucket": "direct_lookup",
+    "question": "What percentage of NVIDIA's workforce holds technical roles according to FY2026 Item 1?",
+    "ground_truth": "More than 80 percent",
+    "evidence_keywords": [
+      "80 percent",
+      "technical roles"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      22
+    ]
+  },
+  {
+    "id": "q010",
+    "bucket": "direct_lookup",
+    "question": "What percentage of NVIDIA's workforce holds an advanced degree in FY2026?",
+    "ground_truth": "More than half of the workforce",
+    "evidence_keywords": [
+      "advanced degree",
+      "half"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      22
+    ]
+  },
+  {
+    "id": "q011",
+    "bucket": "direct_lookup",
+    "question": "How much has NVIDIA invested in research and development since its founding according to FY2026 Item 1?",
+    "ground_truth": "Over $76.7 billion",
+    "evidence_keywords": [
+      "76.7 billion"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      8
+    ]
+  },
+  {
+    "id": "q012",
+    "bucket": "direct_lookup",
+    "question": "What foundational software development platform does NVIDIA highlight in Item 1?",
+    "ground_truth": "NVIDIA CUDA",
+    "evidence_keywords": [
+      "CUDA"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      7
+    ]
+  },
+  {
+    "id": "q013",
+    "bucket": "direct_lookup",
+    "question": "Which government export/import risk does NVIDIA mention regarding automotive products?",
+    "ground_truth": "USG restrictions on automotive products developed or manufactured in China",
+    "evidence_keywords": [
+      "China",
+      "automotive",
+      "USG"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      20
+    ]
+  },
+  {
+    "id": "q014",
+    "bucket": "direct_lookup",
+    "question": "Where is Apple Inc.'s corporate headquarters located?",
+    "ground_truth": "Cupertino, California",
+    "evidence_keywords": [
+      "Cupertino, California"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      52
+    ]
+  },
+  {
+    "id": "q015",
+    "bucket": "direct_lookup",
+    "question": "What was the end date of Apple's FY2026 fiscal year?",
+    "ground_truth": "September 26, 2026",
+    "evidence_keywords": [
+      "September 26, 2026"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "q016",
+    "bucket": "direct_lookup",
+    "question": "What was the end date of Apple's FY2025 fiscal year?",
+    "ground_truth": "September 27, 2025",
+    "evidence_keywords": [
+      "September 27, 2025"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "q017",
+    "bucket": "direct_lookup",
+    "question": "In which Item of Apple's 10-K are Risk Factors located?",
+    "ground_truth": "Part I, Item 1A",
+    "evidence_keywords": [
+      "Item 1A",
+      "Risk Factors"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "q018",
+    "bucket": "direct_lookup",
+    "question": "In which Item of Apple's 10-K is Management's Discussion and Analysis located?",
+    "ground_truth": "Part II, Item 7",
+    "evidence_keywords": [
+      "Item 7",
+      "Management"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      58
+    ]
+  },
+  {
+    "id": "q019",
+    "bucket": "direct_lookup",
+    "question": "What infrastructure supply constraint does Apple highlight for AI and machine learning in FY2026?",
+    "ground_truth": "Constrained supply, extended lead times, and increasing costs for compute capacity and storage",
+    "evidence_keywords": [
+      "compute capacity",
+      "storage resources",
+      "constrained supply"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      12
+    ]
+  },
+  {
+    "id": "q020",
+    "bucket": "direct_lookup",
+    "question": "How does Apple handle third-party intellectual property used in its products and services?",
+    "ground_truth": "Apple licenses third-party IP and seeks or renews licenses on commercial terms",
+    "evidence_keywords": [
+      "licensed from third parties",
+      "licenses"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      13
+    ]
+  },
+  {
+    "id": "q021",
+    "bucket": "direct_lookup",
+    "question": "In which Item of Apple's 10-K are Properties discussed?",
+    "ground_truth": "Part I, Item 2",
+    "evidence_keywords": [
+      "Item 2",
+      "Properties"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      4,
+      52
+    ]
+  },
+  {
+    "id": "q022",
+    "bucket": "direct_lookup",
+    "question": "In which Item of Apple's 10-K are Cybersecurity disclosures located?",
+    "ground_truth": "Item 1C",
+    "evidence_keywords": [
+      "Item 1C",
+      "Cybersecurity"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "q023",
+    "bucket": "direct_lookup",
+    "question": "In which Item of Apple's 10-K are Legal Proceedings located?",
+    "ground_truth": "Item 3",
+    "evidence_keywords": [
+      "Item 3",
+      "Legal Proceedings"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      4
+    ]
+  },
+  {
+    "id": "q024",
+    "bucket": "direct_lookup",
+    "question": "Who is Microsoft Corporation's Chairman and Chief Executive Officer in FY2026?",
+    "ground_truth": "Satya Nadella",
+    "evidence_keywords": [
+      "Satya Nadella"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      42
+    ]
+  },
+  {
+    "id": "q025",
+    "bucket": "direct_lookup",
+    "question": "Where is Microsoft's corporate headquarters located?",
+    "ground_truth": "One Microsoft Way, Redmond, Washington",
+    "evidence_keywords": [
+      "Redmond, Washington",
+      "ONE MICROSOFT WAY"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      2,
+      90
+    ]
+  },
+  {
+    "id": "q026",
+    "bucket": "direct_lookup",
+    "question": "Approximately how many square feet of space does Microsoft have in King County, Washington?",
+    "ground_truth": "Approximately 14 million square feet",
+    "evidence_keywords": [
+      "14 million square feet",
+      "King County"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      90
+    ]
+  },
+  {
+    "id": "q027",
+    "bucket": "direct_lookup",
+    "question": "What are Microsoft's 2030 environmental sustainability goals?",
+    "ground_truth": "Carbon negative, water positive, and zero waste company by 2030",
+    "evidence_keywords": [
+      "carbon negative",
+      "water positive",
+      "zero waste",
+      "2030"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      25
+    ]
+  },
+  {
+    "id": "q028",
+    "bucket": "direct_lookup",
+    "question": "What are Microsoft's three operating segments?",
+    "ground_truth": "Productivity and Business Processes, Intelligent Cloud, and More Personal Computing",
+    "evidence_keywords": [
+      "Productivity and Business Processes",
+      "Intelligent Cloud",
+      "More Personal Computing"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": []
+  },
+  {
+    "id": "q029",
+    "bucket": "direct_lookup",
+    "question": "Which Microsoft segment includes LinkedIn and Dynamics 365?",
+    "ground_truth": "Productivity and Business Processes",
+    "evidence_keywords": [
+      "LinkedIn",
+      "Dynamics 365"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      26
+    ]
+  },
+  {
+    "id": "q030",
+    "bucket": "direct_lookup",
+    "question": "What does Microsoft say about remaining performance obligations in Item 7 Metrics?",
+    "ground_truth": "Commercial portion of revenue allocated to remaining performance obligations including unearned revenue",
+    "evidence_keywords": [
+      "remaining performance obligations",
+      "unearned revenue"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      109
+    ]
+  },
+  {
+    "id": "q031",
+    "bucket": "direct_lookup",
+    "question": "What products are included in Microsoft 365 Commercial products?",
+    "ground_truth": "Windows Commercial on-premises and Office licensed on-premises",
+    "evidence_keywords": [
+      "Windows Commercial",
+      "Office licensed on-premises"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      26
+    ]
+  },
+  {
+    "id": "q032",
+    "bucket": "direct_lookup",
+    "question": "What does Microsoft's Xbox content and services revenue include?",
+    "ground_truth": "First- and third-party content, Xbox Game Pass, and other subscriptions",
+    "evidence_keywords": [
+      "XBOX Game Pass",
+      "first- and third-party content"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      114
+    ]
+  },
+  {
+    "id": "q033",
+    "bucket": "direct_lookup",
+    "question": "What does Windows OEM and Devices revenue cover at Microsoft?",
+    "ground_truth": "Windows Pro/non-Pro OEM licenses and first-party Devices like Surface",
+    "evidence_keywords": [
+      "Windows Pro",
+      "Surface"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      114
+    ]
+  },
+  {
+    "id": "q034",
+    "bucket": "direct_lookup",
+    "question": "What three economies of scale does Microsoft Cloud benefit from?",
+    "ground_truth": "Datacenters that deploy computational resources at lower cost per unit",
+    "evidence_keywords": [
+      "economies of scale",
+      "datacenters"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      23
+    ]
+  },
+  {
+    "id": "q035",
+    "bucket": "direct_lookup",
+    "question": "In which Item does Microsoft list executive officers in the FY2026 10-K?",
+    "ground_truth": "Item 1 (Information About Our Executive Officers)",
+    "evidence_keywords": [
+      "Executive Officers",
+      "Satya Nadella"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      42
+    ]
+  },
+  {
+    "id": "q036",
+    "bucket": "direct_lookup",
+    "question": "What is Microsoft's investor relations website URL listed on the FY2026 cover page?",
+    "ground_truth": "www.microsoft.com/investor",
+    "evidence_keywords": [
+      "microsoft.com/investor"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      2
+    ]
+  },
+  {
+    "id": "q037",
+    "bucket": "direct_lookup",
+    "question": "What is Microsoft's phone number on the FY2026 10-K cover page?",
+    "ground_truth": "(425) 882-8080",
+    "evidence_keywords": [
+      "882-8080"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      2
+    ]
+  },
+  {
+    "id": "q038",
+    "bucket": "direct_lookup",
+    "question": "Who is listed alongside Satya Nadella in Microsoft's FY2026 executive officers table?",
+    "ground_truth": "Judson B. Althoff and Amy L. Coleman",
+    "evidence_keywords": [
+      "Judson B. Althoff",
+      "Amy L. Coleman"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      42
+    ]
+  },
+  {
+    "id": "q039",
+    "bucket": "direct_lookup",
+    "question": "What channels does NVIDIA use to announce material financial information besides SEC filings?",
+    "ground_truth": "Investor relations website, press releases, conference calls, webcasts, and social media",
+    "evidence_keywords": [
+      "investor relations website",
+      "social media"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      5
+    ]
+  },
+  {
+    "id": "q040",
+    "bucket": "direct_lookup",
+    "question": "Under which securities acts does Microsoft note its forward-looking statements safe harbor?",
+    "ground_truth": "Private Securities Litigation Reform Act of 1995, Section 27A, and Section 21E",
+    "evidence_keywords": [
+      "1995",
+      "Section 27A",
+      "Section 21E"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      21
+    ]
+  },
+  {
+    "id": "q041",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's total revenue in FY2026?",
+    "ground_truth": "$215,938 million",
+    "evidence_keywords": [
+      "215,938"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      76,
+      104
+    ]
+  },
+  {
+    "id": "q042",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's total revenue in FY2025?",
+    "ground_truth": "$130,497 million",
+    "evidence_keywords": [
+      "130,497"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      80,
+      76
+    ]
+  },
+  {
+    "id": "q043",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's total revenue in FY2024?",
+    "ground_truth": "$60,922 million",
+    "evidence_keywords": [
+      "60,922"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      80,
+      104
+    ]
+  },
+  {
+    "id": "q044",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's gross margin percentage in FY2026?",
+    "ground_truth": "71.1%",
+    "evidence_keywords": [
+      "71.1"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      76,
+      82
+    ]
+  },
+  {
+    "id": "q045",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's gross margin percentage in FY2025?",
+    "ground_truth": "75.0%",
+    "evidence_keywords": [
+      "75.0"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      80,
+      76
+    ]
+  },
+  {
+    "id": "q046",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's gross margin percentage in FY2024?",
+    "ground_truth": "72.7%",
+    "evidence_keywords": [
+      "72.7"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      80,
+      84
+    ]
+  },
+  {
+    "id": "q047",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's operating income in FY2026?",
+    "ground_truth": "$130,387 million",
+    "evidence_keywords": [
+      "130,387"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      77
+    ]
+  },
+  {
+    "id": "q048",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's operating income in FY2025?",
+    "ground_truth": "$81,453 million",
+    "evidence_keywords": [
+      "81,453"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      80,
+      77
+    ]
+  },
+  {
+    "id": "q049",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's net income in FY2026?",
+    "ground_truth": "$120,067 million",
+    "evidence_keywords": [
+      "120,067"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      77
+    ]
+  },
+  {
+    "id": "q050",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's net income in FY2025?",
+    "ground_truth": "$72,880 million",
+    "evidence_keywords": [
+      "72,880"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      80,
+      77
+    ]
+  },
+  {
+    "id": "q051",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's diluted EPS in FY2026?",
+    "ground_truth": "$4.90",
+    "evidence_keywords": [
+      "4.90"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      77
+    ]
+  },
+  {
+    "id": "q052",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's diluted EPS in FY2025?",
+    "ground_truth": "$2.94",
+    "evidence_keywords": [
+      "2.94"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      77
+    ]
+  },
+  {
+    "id": "q053",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's research and development expense in FY2026?",
+    "ground_truth": "$18,497 million",
+    "evidence_keywords": [
+      "18,497"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      104
+    ]
+  },
+  {
+    "id": "q054",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's research and development expense in FY2025?",
+    "ground_truth": "$12,914 million",
+    "evidence_keywords": [
+      "12,914"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      89,
+      104
+    ]
+  },
+  {
+    "id": "q055",
+    "bucket": "table_numerical",
+    "question": "What was NVIDIA's operating income as a percentage of revenue in FY2026?",
+    "ground_truth": "60.4%",
+    "evidence_keywords": [
+      "60.4"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      82
+    ]
+  },
+  {
+    "id": "q056",
+    "bucket": "table_numerical",
+    "question": "What was Apple's total net sales in FY2026?",
+    "ground_truth": "$478,834 million",
+    "evidence_keywords": [
+      "478,834"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      73
+    ]
+  },
+  {
+    "id": "q057",
+    "bucket": "table_numerical",
+    "question": "What was Apple's total net sales in FY2025?",
+    "ground_truth": "$416,161 million",
+    "evidence_keywords": [
+      "416,161"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      62,
+      73
+    ]
+  },
+  {
+    "id": "q058",
+    "bucket": "table_numerical",
+    "question": "What was Apple's total net sales in FY2024?",
+    "ground_truth": "$391,035 million",
+    "evidence_keywords": [
+      "391,035"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      62,
+      73
+    ]
+  },
+  {
+    "id": "q059",
+    "bucket": "table_numerical",
+    "question": "What were Apple's Services net sales in FY2026?",
+    "ground_truth": "$123,301 million",
+    "evidence_keywords": [
+      "123,301"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      73
+    ]
+  },
+  {
+    "id": "q060",
+    "bucket": "table_numerical",
+    "question": "What were Apple's Products net sales in FY2026?",
+    "ground_truth": "$355,533 million",
+    "evidence_keywords": [
+      "355,533"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      73
+    ]
+  },
+  {
+    "id": "q061",
+    "bucket": "table_numerical",
+    "question": "What was Apple's net income in FY2026?",
+    "ground_truth": "$132,175 million",
+    "evidence_keywords": [
+      "132,175"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      84
+    ]
+  },
+  {
+    "id": "q062",
+    "bucket": "table_numerical",
+    "question": "What was Apple's net income in FY2025?",
+    "ground_truth": "$112,010 million",
+    "evidence_keywords": [
+      "112,010"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      63,
+      73
+    ]
+  },
+  {
+    "id": "q063",
+    "bucket": "table_numerical",
+    "question": "What were Apple's total assets in FY2026?",
+    "ground_truth": "$404,548 million",
+    "evidence_keywords": [
+      "404,548"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      79
+    ]
+  },
+  {
+    "id": "q064",
+    "bucket": "table_numerical",
+    "question": "What were Apple's total assets in FY2025?",
+    "ground_truth": "$359,241 million",
+    "evidence_keywords": [
+      "359,241"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      68,
+      79
+    ]
+  },
+  {
+    "id": "q065",
+    "bucket": "table_numerical",
+    "question": "What was Apple's accounts payable balance in FY2026?",
+    "ground_truth": "$82,252 million",
+    "evidence_keywords": [
+      "82,252"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      79
+    ]
+  },
+  {
+    "id": "q066",
+    "bucket": "table_numerical",
+    "question": "What was Apple's depreciation and amortization expense in FY2026?",
+    "ground_truth": "$13,423 million",
+    "evidence_keywords": [
+      "13,423"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      84
+    ]
+  },
+  {
+    "id": "q067",
+    "bucket": "table_numerical",
+    "question": "What was Apple's share-based compensation expense in FY2026?",
+    "ground_truth": "$13,789 million",
+    "evidence_keywords": [
+      "13,789"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      84
+    ]
+  },
+  {
+    "id": "q068",
+    "bucket": "table_numerical",
+    "question": "What was Microsoft's total revenue in FY2026?",
+    "ground_truth": "$331,839 million",
+    "evidence_keywords": [
+      "331,839"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      115
+    ]
+  },
+  {
+    "id": "q069",
+    "bucket": "table_numerical",
+    "question": "What was Microsoft's total revenue in FY2025?",
+    "ground_truth": "$281,724 million",
+    "evidence_keywords": [
+      "281,724"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      112,
+      115
+    ]
+  },
+  {
+    "id": "q070",
+    "bucket": "table_numerical",
+    "question": "What was Microsoft's gross margin in FY2026?",
+    "ground_truth": "$225,465 million",
+    "evidence_keywords": [
+      "225,465"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      115
+    ]
+  },
+  {
+    "id": "q071",
+    "bucket": "table_numerical",
+    "question": "What was Microsoft's operating income in FY2026?",
+    "ground_truth": "$155,237 million",
+    "evidence_keywords": [
+      "155,237"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      115
+    ]
+  },
+  {
+    "id": "q072",
+    "bucket": "table_numerical",
+    "question": "What was Microsoft's net income in FY2026?",
+    "ground_truth": "$133,749 million",
+    "evidence_keywords": [
+      "133,749"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      115
+    ]
+  },
+  {
+    "id": "q073",
+    "bucket": "table_numerical",
+    "question": "What was Microsoft's net income in FY2025?",
+    "ground_truth": "$101,832 million",
+    "evidence_keywords": [
+      "101,832"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      112,
+      115
+    ]
+  },
+  {
+    "id": "q074",
+    "bucket": "table_numerical",
+    "question": "What was Microsoft's research and development expense in FY2025?",
+    "ground_truth": "$32,488 million",
+    "evidence_keywords": [
+      "32,488"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      135
+    ]
+  },
+  {
+    "id": "q075",
+    "bucket": "table_numerical",
+    "question": "What was Microsoft's Productivity and Business Processes revenue in FY2026?",
+    "ground_truth": "$139,996 million",
+    "evidence_keywords": [
+      "139,996"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      122
+    ]
+  },
+  {
+    "id": "q076",
+    "bucket": "multi_hop",
+    "question": "How much did NVIDIA's revenue grow in dollars and percentage from FY2025 to FY2026?",
+    "ground_truth": "From $130,497M to $215,938M (up 65%)",
+    "evidence_keywords": [
+      "215,938",
+      "130,497",
+      "65%"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      76
+    ]
+  },
+  {
+    "id": "q077",
+    "bucket": "multi_hop",
+    "question": "How did NVIDIA's gross margin change between FY2025 and FY2026?",
+    "ground_truth": "Decreased from 75.0% to 71.1% (-3.9 percentage points)",
+    "evidence_keywords": [
+      "71.1",
+      "75.0",
+      "3.9"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      76
+    ]
+  },
+  {
+    "id": "q078",
+    "bucket": "multi_hop",
+    "question": "How did NVIDIA's R&D expense as a percentage of revenue change from FY2024 to FY2026?",
+    "ground_truth": "Decreased from 14.2% (FY24) to 9.9% (FY25) to 8.6% (FY26)",
+    "evidence_keywords": [
+      "14.2",
+      "9.9",
+      "8.6"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      82,
+      84
+    ]
+  },
+  {
+    "id": "q079",
+    "bucket": "multi_hop",
+    "question": "How much did NVIDIA's net income grow from FY2024 to FY2026?",
+    "ground_truth": "From $29,760M (FY24) to $72,880M (FY25) to $120,067M (FY26)",
+    "evidence_keywords": [
+      "120,067",
+      "72,880",
+      "29,760"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      77,
+      80
+    ]
+  },
+  {
+    "id": "q080",
+    "bucket": "multi_hop",
+    "question": "How did NVIDIA's diluted EPS change from FY2025 to FY2026?",
+    "ground_truth": "Increased from $2.94 to $4.90 (up 67%)",
+    "evidence_keywords": [
+      "4.90",
+      "2.94",
+      "67%"
+    ],
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_pages": [
+      77
+    ]
+  },
+  {
+    "id": "q081",
+    "bucket": "multi_hop",
+    "question": "How did Apple's Services net sales grow from FY2024 to FY2026?",
+    "ground_truth": "From $96,169M (FY24) to $109,158M (FY25) to $123,301M (FY26)",
+    "evidence_keywords": [
+      "123,301",
+      "109,158",
+      "96,169"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      73
+    ]
+  },
+  {
+    "id": "q082",
+    "bucket": "multi_hop",
+    "question": "How did Apple's Products net sales change from FY2025 to FY2026?",
+    "ground_truth": "Increased from $307,003M to $355,533M",
+    "evidence_keywords": [
+      "355,533",
+      "307,003"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      73
+    ]
+  },
+  {
+    "id": "q083",
+    "bucket": "multi_hop",
+    "question": "How did Apple's total net sales grow from FY2024 to FY2026?",
+    "ground_truth": "From $391,035M to $416,161M to $478,834M",
+    "evidence_keywords": [
+      "478,834",
+      "416,161",
+      "391,035"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      73
+    ]
+  },
+  {
+    "id": "q084",
+    "bucket": "multi_hop",
+    "question": "How did Apple's total assets change from FY2025 to FY2026?",
+    "ground_truth": "Increased from $359,241M to $404,548M",
+    "evidence_keywords": [
+      "404,548",
+      "359,241"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      79
+    ]
+  },
+  {
+    "id": "q085",
+    "bucket": "multi_hop",
+    "question": "How did Apple's net income grow from FY2024 to FY2026?",
+    "ground_truth": "From $93,736M (FY24) to $112,010M (FY25) to $132,175M (FY26)",
+    "evidence_keywords": [
+      "132,175",
+      "112,010",
+      "93,736"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      84
+    ]
+  },
+  {
+    "id": "q086",
+    "bucket": "multi_hop",
+    "question": "How much did Microsoft's total revenue grow from FY2025 to FY2026?",
+    "ground_truth": "From $281,724M to $331,839M (up 18%)",
+    "evidence_keywords": [
+      "331,839",
+      "281,724",
+      "18%"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      115
+    ]
+  },
+  {
+    "id": "q087",
+    "bucket": "multi_hop",
+    "question": "How much did Microsoft's operating income grow from FY2024 to FY2026?",
+    "ground_truth": "From $109,433M (FY24) to $128,528M (FY25) to $155,237M (FY26)",
+    "evidence_keywords": [
+      "155,237",
+      "128,528",
+      "109,433"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      112,
+      115
+    ]
+  },
+  {
+    "id": "q088",
+    "bucket": "multi_hop",
+    "question": "How did Microsoft's Productivity and Business Processes revenue change from FY2025 to FY2026?",
+    "ground_truth": "Increased from $120,810M to $139,996M (up 16%)",
+    "evidence_keywords": [
+      "139,996",
+      "120,810",
+      "16%"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      122
+    ]
+  },
+  {
+    "id": "q089",
+    "bucket": "multi_hop",
+    "question": "How did Microsoft's R&D expense change from FY2024 to FY2025?",
+    "ground_truth": "Increased from $29,510M to $32,488M (up 10%)",
+    "evidence_keywords": [
+      "32,488",
+      "29,510",
+      "10%"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      135
+    ]
+  },
+  {
+    "id": "q090",
+    "bucket": "multi_hop",
+    "question": "Which company generated higher total revenue in FY2026: Apple or Microsoft?",
+    "ground_truth": "Apple ($478,834M) vs Microsoft ($331,839M)",
+    "evidence_keywords": [
+      "478,834",
+      "331,839"
+    ],
+    "expected_tickers": [
+      "AAPL",
+      "MSFT"
+    ],
+    "expected_pages": [
+      73,
+      115
+    ]
+  },
+  {
+    "id": "q091",
+    "bucket": "multi_hop",
+    "question": "Which company generated higher net income in FY2026: Microsoft or NVIDIA?",
+    "ground_truth": "Microsoft ($133,749M) vs NVIDIA ($120,067M)",
+    "evidence_keywords": [
+      "133,749",
+      "120,067"
+    ],
+    "expected_tickers": [
+      "MSFT",
+      "NVDA"
+    ],
+    "expected_pages": [
+      115,
+      77
+    ]
+  },
+  {
+    "id": "q092",
+    "bucket": "multi_hop",
+    "question": "Compare FY2026 total revenue across Apple, Microsoft, and NVIDIA.",
+    "ground_truth": "Apple $478,834M, Microsoft $331,839M, NVIDIA $215,938M",
+    "evidence_keywords": [
+      "478,834",
+      "331,839",
+      "215,938"
+    ],
+    "expected_tickers": [
+      "AAPL",
+      "MSFT",
+      "NVDA"
+    ],
+    "expected_pages": [
+      73,
+      115,
+      76
+    ]
+  },
+  {
+    "id": "q093",
+    "bucket": "multi_hop",
+    "question": "Compare FY2026 net income across Apple, Microsoft, and NVIDIA.",
+    "ground_truth": "Microsoft $133,749M, Apple $132,175M, NVIDIA $120,067M",
+    "evidence_keywords": [
+      "133,749",
+      "132,175",
+      "120,067"
+    ],
+    "expected_tickers": [
+      "MSFT",
+      "AAPL",
+      "NVDA"
+    ],
+    "expected_pages": [
+      115,
+      84,
+      77
+    ]
+  },
+  {
+    "id": "q094",
+    "bucket": "multi_hop",
+    "question": "Which company had higher FY2025 net income: Apple or NVIDIA?",
+    "ground_truth": "Apple ($112,010M) vs NVIDIA ($72,880M)",
+    "evidence_keywords": [
+      "112,010",
+      "72,880"
+    ],
+    "expected_tickers": [
+      "AAPL",
+      "NVDA"
+    ],
+    "expected_pages": [
+      63,
+      80
+    ]
+  },
+  {
+    "id": "q095",
+    "bucket": "multi_hop",
+    "question": "Compare FY2025 operating income between Microsoft and NVIDIA.",
+    "ground_truth": "Microsoft $128,528M vs NVIDIA $81,453M",
+    "evidence_keywords": [
+      "128,528",
+      "81,453"
+    ],
+    "expected_tickers": [
+      "MSFT",
+      "NVDA"
+    ],
+    "expected_pages": [
+      112,
+      80
+    ]
+  },
+  {
+    "id": "q096",
+    "bucket": "multi_hop",
+    "question": "How did Apple's cost of sales compare between Products and Services in FY2026?",
+    "ground_truth": "Products $215,874M vs Services $29,358M",
+    "evidence_keywords": [
+      "215,874",
+      "29,358"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      73
+    ]
+  },
+  {
+    "id": "q097",
+    "bucket": "multi_hop",
+    "question": "How did Microsoft's gross margin grow from FY2025 to FY2026?",
+    "ground_truth": "From $193,893M to $225,465M (up 16%)",
+    "evidence_keywords": [
+      "225,465",
+      "193,893",
+      "16%"
+    ],
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_pages": [
+      115
+    ]
+  },
+  {
+    "id": "q098",
+    "bucket": "multi_hop",
+    "question": "Compare NVIDIA's FY2026 operating income ($130,387M) with Microsoft's FY2026 operating income ($155,237M).",
+    "ground_truth": "Microsoft $155,237M vs NVIDIA $130,387M",
+    "evidence_keywords": [
+      "155,237",
+      "130,387"
+    ],
+    "expected_tickers": [
+      "MSFT",
+      "NVDA"
+    ],
+    "expected_pages": [
+      115,
+      77
+    ]
+  },
+  {
+    "id": "q099",
+    "bucket": "multi_hop",
+    "question": "How did Apple's accounts payable change from FY2025 to FY2026?",
+    "ground_truth": "Increased from $69,860M to $82,252M",
+    "evidence_keywords": [
+      "82,252",
+      "69,860"
+    ],
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_pages": [
+      79
+    ]
+  },
+  {
+    "id": "q100",
+    "bucket": "multi_hop",
+    "question": "Compare NVIDIA's FY2025 R&D expense ($12,914M) with Microsoft's FY2025 R&D expense ($32,488M).",
+    "ground_truth": "Microsoft $32,488M vs NVIDIA $12,914M",
+    "evidence_keywords": [
+      "32,488",
+      "12,914"
+    ],
+    "expected_tickers": [
+      "MSFT",
+      "NVDA"
+    ],
+    "expected_pages": [
+      135,
+      89
+    ]
+  },
+  {
+    "id": "q101",
+    "bucket": "unanswerable",
+    "question": "What was Tesla's total Cybertruck delivery count in FY2025?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q102",
+    "bucket": "unanswerable",
+    "question": "What was Amazon Web Services (AWS) operating margin in Q4 2025?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q103",
+    "bucket": "unanswerable",
+    "question": "What is SpaceX's current private market valuation?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q104",
+    "bucket": "unanswerable",
+    "question": "What was Alphabet's Google Cloud revenue in FY2025?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q105",
+    "bucket": "unanswerable",
+    "question": "What was NVIDIA's exact Q1 FY2028 revenue guidance?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q106",
+    "bucket": "unanswerable",
+    "question": "How many shares of Bitcoin did Apple hold on its balance sheet in FY2026?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q107",
+    "bucket": "unanswerable",
+    "question": "What was Meta Platforms' Reality Labs operating loss in 2025?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q108",
+    "bucket": "unanswerable",
+    "question": "What is the exact retail launch price of the iPhone 19 Pro Max?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q109",
+    "bucket": "unanswerable",
+    "question": "Who won the 2026 FIFA World Cup final?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q110",
+    "bucket": "unanswerable",
+    "question": "What was AMD's MI400 GPU revenue in FY2026?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q111",
+    "bucket": "unanswerable",
+    "question": "What was Taiwan Semiconductor Manufacturing Company's (TSMC) gross margin in 2025?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q112",
+    "bucket": "unanswerable",
+    "question": "What is Satya Nadella's exact personal home address?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q113",
+    "bucket": "unanswerable",
+    "question": "What was Oracle's cloud infrastructure revenue in FY2026?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q114",
+    "bucket": "unanswerable",
+    "question": "How many Model Y vehicles did Tesla produce in Berlin in 2025?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q115",
+    "bucket": "unanswerable",
+    "question": "What was Netflix's subscriber count in EMEA in Q3 2026?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q116",
+    "bucket": "unanswerable",
+    "question": "What is the Federal Reserve's target federal funds rate for December 2027?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q117",
+    "bucket": "unanswerable",
+    "question": "What was Broadcom's custom AI ASIC revenue in FY2026?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q118",
+    "bucket": "unanswerable",
+    "question": "How much did OpenAI pay Microsoft in cash dividends in FY2026?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q119",
+    "bucket": "unanswerable",
+    "question": "What was Intel Foundry's operating loss in FY2025?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  },
+  {
+    "id": "q120",
+    "bucket": "unanswerable",
+    "question": "What is the market capitalization of Aramco as of December 2026?",
+    "ground_truth": "I cannot verify this from the indexed filings.",
+    "evidence_keywords": [],
+    "expected_tickers": [],
+    "expected_pages": []
+  }
+]
